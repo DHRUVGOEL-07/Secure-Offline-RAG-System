@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pypdf
+pytesseract
+pdf2image
+sentence-transformers
+faiss-cpu
+rank-bm25
+numpy
+python-multipart
